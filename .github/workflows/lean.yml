@@ -1,0 +1,70 @@
+# Checks the formal proof and the example on every push and pull request to main.
+#
+# Job `lean`: builds the library QuittingGames (the Lake package is in lean/, toolchain and Mathlib pinned there),
+# then runs StatementAudit.lean, which prints the statement of QG.main, every definition it uses and its axioms.
+# The job fails unless QG.main depends only on propext, Classical.choice and Quot.sound.
+# Job `example`: runs sv_example_check.py with the versions in the README.
+
+name: Verification
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lean:
+    name: Lean build and statement audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Build QuittingGames (Mathlib cache, then lake build)
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: lean
+          auto-config: false
+          build: true
+          use-mathlib-cache: true
+
+      - name: Print the statement of QG.main, its definitions and its axioms
+        working-directory: lean
+        run: lake env lean ../StatementAudit.lean | tee "$RUNNER_TEMP/statement-audit.log"
+
+      - name: Check the axioms
+        run: |
+          log="$RUNNER_TEMP/statement-audit.log"
+          expected="depends on axioms: [propext, Classical.choice, Quot.sound]"
+          grep -F "'QG.main' $expected" "$log"
+          grep -F "'QG.Audit.not_eq_never' $expected" "$log"
+
+  example:
+    name: Example of Solan and Vieille
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install sympy and python-flint
+        run: python -m pip install sympy==1.14.0 python-flint==0.9.0
+
+      - name: Run sv_example_check.py
+        run: |
+          python sv_example_check.py | tee "$RUNNER_TEMP/sv.log"
+          test "$(tail -n 1 "$RUNNER_TEMP/sv.log")" = "ALL CHECKS PASSED"

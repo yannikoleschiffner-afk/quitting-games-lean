@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite the paper (preferred-citation) and this software."
+type: software
+title: "Lean 4 formalization and exact check for \"Existence of ε-equilibria in quitting games with any number of players\""
+authors:
+  - family-names: "Schiffner"
+    given-names: "Yannik Ole"
+    affiliation: "National University of Singapore"
+version: "1"
+date-released: 2026-12-09
+doi: "10.5281/zenodo.25012846"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25012846"
+    description: "Version 1, archived on Zenodo"
+  - type: doi
+    value: "10.5281/zenodo.25012845"
+    description: "All versions on Zenodo (concept DOI)"
+license: Apache-2.0
+repository-code: "https://github.com/yannikoleschiffner-afk/quitting-games-lean"
+abstract: >-
+  Supplementary material for the paper "Existence of ε-equilibria in quitting games with any number of players".
+  It holds the Lean 4 and Mathlib formalization of the paper's main theorem (QG.main: every quitting game with
+  n ≥ 2 players has a Nash ε-equilibrium for every ε > 0), an audit that prints this statement, every definition
+  it uses and its axioms, and a script that checks the paper's remark on the example of Solan and Vieille.
+keywords:
+  - quitting games
+  - stochastic games
+  - ε-equilibrium
+  - topological degree
+  - Lean 4
+  - Mathlib
+  - formal verification
+preferred-citation:
+  type: article
+  title: "Existence of ε-equilibria in quitting games with any number of players"
+  authors:
+    - family-names: "Schiffner"
+      given-names: "Yannik Ole"
+      affiliation: "National University of Singapore"
+  year: 2026
+  status: preprint
+  identifiers:
+    - type: doi
+      value: "10.5281/zenodo.25012846"
+      description: "Supplementary material (this repository, archived on Zenodo)"

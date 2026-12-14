@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="946" height="616" viewBox="0 0 946 616" role="img" aria-labelledby="title desc">
+<title id="title">Module structure of the Lean formalization</title>
+<desc id="desc">Import graph of the files in lean/QuittingGames. An arrow from A to B means that B imports A. Main.lean, which proves QG.main, is at the bottom.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6e7681"/></marker></defs>
+<rect x="661.0" y="10.0" width="268.0" height="295.0" rx="10" fill="none" stroke="#656c76" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="671.0" y="26.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#848d97" text-anchor="start">Brouwer/  ·  3 files, 602 lines</text>
+<text x="671.0" y="41.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#768390" text-anchor="start">the topological degree; imports only Mathlib</text>
+<text x="10.0" y="26.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#848d97" text-anchor="start">Game-theoretic part  ·  10 files, 3,488 lines</text>
+<text x="10.0" y="602.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#768390" text-anchor="start">An arrow from A to B: B imports A.</text>
+<path d="M729.0,148.5 V179.5 H795.0 V202.5" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M861.0,148.5 V179.5 H795.0 V202.5" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M465.0,296.0 V327.0 H729.0 V350.0" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M465.0,296.0 V327.0 H465.0 V350.0" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M465.0,148.5 V179.5 H465.0 V202.5" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M465.0,296.0 V327.0 H597.0 V350.0" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M69.0,458.5 V489.5 H465.0 V512.5" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M465.0,458.5 V489.5 H465.0 V512.5" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M597.0,458.5 V489.5 H465.0 V512.5" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M729.0,458.5 V489.5 H465.0 V512.5" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M861.0,458.5 V489.5 H465.0 V512.5" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M333.0,458.5 V489.5 H465.0 V512.5" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M201.0,458.5 V489.5 H465.0 V512.5" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M854.0,249.2 H936.0 V489.5 H465.0 V512.5" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M465.0,296.0 V327.0 H69.0 V350.0" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M465.0,296.0 V327.0 H201.0 V350.0" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M465.0,296.0 V327.0 H333.0 V350.0" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M465.0,296.0 V327.0 H861.0 V350.0" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="406.0" y="55.0" width="118.0" height="93.5" rx="6" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="465.0" y="79.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f0f6fc" text-anchor="middle">Basic</text>
+<text x="465.0" y="100.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1" text-anchor="middle">definitions</text>
+<text x="465.0" y="136.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9198a1" text-anchor="middle">234 lines</text>
+<rect x="802.0" y="55.0" width="118.0" height="93.5" rx="6" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="861.0" y="79.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f0f6fc" text-anchor="middle">Approx</text>
+<text x="861.0" y="100.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1" text-anchor="middle">smooth</text>
+<text x="861.0" y="115.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1" text-anchor="middle">approximation</text>
+<text x="861.0" y="136.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9198a1" text-anchor="middle">61 lines</text>
+<rect x="670.0" y="55.0" width="118.0" height="93.5" rx="6" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="729.0" y="79.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f0f6fc" text-anchor="middle">Core</text>
+<text x="729.0" y="100.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1" text-anchor="middle">Heinz integral</text>
+<text x="729.0" y="136.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9198a1" text-anchor="middle">308 lines</text>
+<rect x="736.0" y="202.5" width="118.0" height="93.5" rx="6" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="795.0" y="226.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f0f6fc" text-anchor="middle">Deg</text>
+<text x="795.0" y="247.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1" text-anchor="middle">degree and its</text>
+<text x="795.0" y="262.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1" text-anchor="middle">three properties</text>
+<text x="795.0" y="284.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9198a1" text-anchor="middle">233 lines</text>
+<rect x="670.0" y="350.0" width="118.0" height="108.5" rx="6" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="729.0" y="374.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f0f6fc" text-anchor="middle">Collar</text>
+<text x="729.0" y="395.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1" text-anchor="middle">Lem. 5.1, App. A</text>
+<text x="729.0" y="446.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9198a1" text-anchor="middle">470 lines</text>
+<rect x="406.0" y="350.0" width="118.0" height="108.5" rx="6" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="465.0" y="374.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f0f6fc" text-anchor="middle">Degree</text>
+<text x="465.0" y="395.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1" text-anchor="middle">Lem. 4.1</text>
+<text x="465.0" y="446.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9198a1" text-anchor="middle">327 lines</text>
+<rect x="406.0" y="202.5" width="118.0" height="93.5" rx="6" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="465.0" y="226.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f0f6fc" text-anchor="middle">Interfaces</text>
+<text x="465.0" y="247.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1" text-anchor="middle">the facts each</text>
+<text x="465.0" y="262.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1" text-anchor="middle">module proves</text>
+<text x="465.0" y="284.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9198a1" text-anchor="middle">115 lines</text>
+<rect x="538.0" y="350.0" width="118.0" height="108.5" rx="6" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="597.0" y="374.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f0f6fc" text-anchor="middle">LocalIndex</text>
+<text x="597.0" y="395.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1" text-anchor="middle">Lem. 4.3, 4.4</text>
+<text x="597.0" y="446.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9198a1" text-anchor="middle">167 lines</text>
+<rect x="340.0" y="512.5" width="250.0" height="93.5" rx="6" fill="#0f2a4d" stroke="#4493f8" stroke-width="1.6"/>
+<text x="465.0" y="536.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#4493f8" text-anchor="middle">Main</text>
+<text x="465.0" y="557.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1" text-anchor="middle">Theorem 5.5 and the Main Theorem</text>
+<text x="465.0" y="572.5" font-family="ui-monospace, SFMono-Regular, &apos;SF Mono&apos;, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="11.5" fill="#4493f8" text-anchor="middle">QG.main</text>
+<text x="465.0" y="594.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9198a1" text-anchor="middle">103 lines</text>
+<rect x="10.0" y="350.0" width="118.0" height="108.5" rx="6" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="69.0" y="374.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f0f6fc" text-anchor="middle">OneShot</text>
+<text x="69.0" y="395.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1" text-anchor="middle">Lem. 3.1, 3.2,</text>
+<text x="69.0" y="410.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1" text-anchor="middle">3.4, 4.2, 4.3</text>
+<text x="69.0" y="446.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9198a1" text-anchor="middle">664 lines</text>
+<rect x="142.0" y="350.0" width="118.0" height="108.5" rx="6" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="201.0" y="374.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f0f6fc" text-anchor="middle">Payoff</text>
+<text x="201.0" y="395.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1" text-anchor="middle">Lem. 3.5–3.6,</text>
+<text x="201.0" y="410.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1" text-anchor="middle">Cor. 3.7,</text>
+<text x="201.0" y="425.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1" text-anchor="middle">Thm 5.5 (ii, iii)</text>
+<text x="201.0" y="446.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9198a1" text-anchor="middle">612 lines</text>
+<rect x="274.0" y="350.0" width="118.0" height="108.5" rx="6" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="333.0" y="374.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f0f6fc" text-anchor="middle">Potential</text>
+<text x="333.0" y="395.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1" text-anchor="middle">Prop. 3.8</text>
+<text x="333.0" y="446.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9198a1" text-anchor="middle">204 lines</text>
+<rect x="802.0" y="350.0" width="118.0" height="108.5" rx="6" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="861.0" y="374.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f0f6fc" text-anchor="middle">Topology</text>
+<text x="861.0" y="395.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1" text-anchor="middle">Lem. 4.5, 5.2,</text>
+<text x="861.0" y="410.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1" text-anchor="middle">5.3, Prop. 5.4</text>
+<text x="861.0" y="446.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Noto Sans&apos;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9198a1" text-anchor="middle">592 lines</text>
+</svg>
