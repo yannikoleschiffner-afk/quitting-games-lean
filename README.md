@@ -16,8 +16,7 @@
 -->
 <!-- header:end -->
 
-Supplementary material for the paper of this title by Yannik Ole Schiffner (preprint, under review at a journal;
-SSRN abstract 7807698, posting pending). Archived release: https://doi.org/10.5281/zenodo.25012846. The files in
+Supplementary material for the paper of this title by Yannik Ole Schiffner (preprint, under review at a journal). Archived release: https://doi.org/10.5281/zenodo.25012846. The files in
 `lean/`, `StatementAudit.lean` and `sv_example_check.py` match that release line for line.
 Code license: Apache-2.0.
 
