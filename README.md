@@ -2,7 +2,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg">
-  <img alt="Existence of ε-equilibria in quitting games with any number of players. The main theorem, for every n ≥ 2 and ε &gt; 0, is machine-checked in Lean 4. Hasse diagram of the 15 quitting sets of the four-player example of Solan and Vieille (2002), joined by their 28 inclusions; the six sets marked in colour are those that can end play in the period-2 equilibrium checked by sv_example_check.py, where only players 1 and 3 quit in odd stages and only players 2 and 4 in even stages." src=".github/assets/banner-light.svg" width="100%">
+  <img alt="Existence of ε-equilibria in quitting games with any number of players. The main theorem, for every n ≥ 2 and ε &gt; 0, is formally verified in Lean 4. Hasse diagram of the 15 quitting sets of the four-player example of Solan and Vieille (2002), joined by their 28 inclusions; the six sets marked in colour are those that can end play in the period-2 equilibrium checked by sv_example_check.py, where only players 1 and 3 quit in odd stages and only players 2 and 4 in even stages." src=".github/assets/banner-light.svg" width="100%">
 </picture>
 </p>
 
