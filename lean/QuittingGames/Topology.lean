@@ -186,7 +186,7 @@ lemma key (hO : G.OneShotFacts) (hI : G.IndexFacts D) {w₀ : Vec n}
 lemma const_on (f : Vec n → ℝ) {Wd S : Set (Vec n)}
     (hloc : ∀ w₀ ∈ Wd, ∀ᶠ w in 𝓝 w₀, w ∈ Wd → f w = f w₀) (hS : IsPreconnected S)
     (hSW : S ⊆ Wd) {x y : Vec n} (hx : x ∈ S) (hy : y ∈ S) : f x = f y :=
-  hS.eq_of_locallyConst (fun z hz => eventually_nhdsWithin_iff.2 <| by
+  eq_of_locallyConst hS (fun z hz => eventually_nhdsWithin_iff.2 <| by
     filter_upwards [hloc z (hSW hz)] with w hw hwS using hw (hSW hwS)) hx hy
 
 /-- `S_C(w) = {p ∈ E(w) | Y(w,p) ∈ C}`. -/
@@ -568,7 +568,7 @@ theorem Game.no_potential (G : Game n) (D : DegreeTheory n) {η : ℝ} (hS : G.S
       · refine ⟨hwA.1, pos_coords hS hwA.1 (hγpos t ⟨ht.1, by linarith [ht.2]⟩), fun p hp hp0 => ?_⟩
         linarith [out_le hdrop hwA.1 hp, hazard_nonneg hO hp,
           hlow t ⟨htt.le, by linarith [ht.2]⟩]
-  -- Step (5): `ν(u) = 0` but `ν(w') = -1`
+  -- Step (5): `D'_C(u) = 0` but `D'_C(w') = -1`
   have hu_Γ : u ∈ Γ := Or.inl ⟨0, ⟨le_rfl, hth0.le⟩, γ₀.extend_zero⟩
   have hw'_Γ : γ₂ t' ∈ Γ := Or.inr ⟨t', ⟨by linarith, le_rfl⟩, rfl⟩
   have hνeq := const_on (fun w => G.ind D w (Sel' G C w))

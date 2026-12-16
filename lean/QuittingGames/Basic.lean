@@ -2,7 +2,7 @@ import Mathlib
 
 /-!
 # Quitting games: shared definitions (players `Fin n`, vectors `Vec n = Fin n → ℝ`, sup norm)
-Definitions only; section and lemma numbers refer to `paper/quitting_existence.tex`.
+Definitions only; section and lemma numbers refer to the paper.
 -/
 
 open Finset
@@ -221,7 +221,7 @@ def Game.ind (G : Game n) (D : DegreeTheory n) (w : Vec n) (S : Set (Vec n)) : �
   if h : ∃ O, G.Isolates w S O then D.deg (G.fmap w) h.choose else 0
 
 /-- A function that is locally constant on a preconnected set is constant on it. -/
-lemma _root_.IsPreconnected.eq_of_locallyConst {X Y : Type*} [TopologicalSpace X] {S : Set X}
+lemma eq_of_locallyConst {X Y : Type*} [TopologicalSpace X] {S : Set X}
     (hS : IsPreconnected S) {f : X → Y} (hloc : ∀ x ∈ S, ∀ᶠ y in nhdsWithin x S, f y = f x)
     {a b : X} (ha : a ∈ S) (hb : b ∈ S) : f a = f b := by
   let : TopologicalSpace Y := ⊥

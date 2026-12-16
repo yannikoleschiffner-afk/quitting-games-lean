@@ -2,7 +2,7 @@ import QuittingGames.Interfaces
 
 /-!
 # One-shot facts (contract `OneShotFacts`)
-Paper: Sections 2–4 (equations (affine), (eqpayoff); Lemmas 3.1, 3.2, 3.4, 4.2; the solo stage of
+Paper: Sections 2–4 (equations (2), (3); Lemmas 3.1, 3.2, 3.4, 4.2; the solo stage of
 Lemma 4.3). The expansion in odds ratios is used only to compute the stage where one rival quits.
 -/
 
@@ -267,9 +267,6 @@ lemma rivalProb_odds (p : Vec n) (i : Fin n) (hp : ∀ j ∈ univ.erase i, p j <
   have hne : ∏ j ∈ T, (1 - p j) ≠ 0 :=
     (Finset.prod_pos fun j hj => sub_pos.2 (hp j (hT hj))).ne'
   field_simp
-
-lemma rho_pos (p : Vec n) (i : Fin n) (hp : ∀ j ∈ univ.erase i, p j < 1) : 0 < rho p i :=
-  Finset.prod_pos fun j hj => sub_pos.2 (hp j hj)
 
 lemma rho_mul_Pod (p : Vec n) (i : Fin n) (hp : ∀ j ∈ univ.erase i, p j < 1) :
     rho p i * Pod p i = 1 := by

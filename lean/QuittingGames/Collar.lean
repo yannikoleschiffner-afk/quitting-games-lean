@@ -98,7 +98,7 @@ theorem PathOK.mono {V : Vec n → ℝ} {w : Vec n} {c c' : ℝ} (h : PathOK G �
     (by nlinarith)⟩
 
 open Classical in
-/-- The vector `v(b,i)` of Step 1. -/
+/-- The vector `v(b,i)` defined before Lemma 4.3. -/
 def vv (b : Vec n) (i : Fin n) : Vec n := fun k =>
   if k = i then 0 else if G.mu k ≤ 0 ∧ b k = 0 then max (G.Rcol i k) 0 else G.Rcol i k - b k
 
@@ -133,7 +133,7 @@ theorem vv_neg_of_top (hO : G.OneShotFacts) {b : Vec n} {i k : Fin n} (hbi : b i
   simp only [Game.Rcol] at *
   linarith
 
-/-- Step 1: the dichotomy. If (A) fails at `b`, then (B) holds. -/
+/-- Lemma 4.3(b), first part: if `b` has type 2, then `∇V(b) · v(b,i) ≤ -1`. -/
 theorem typeB_grad (hO : G.OneShotFacts) (hS : G.SoloGrad η) (V : Vec n → ℝ) (hV : ContDiff ℝ 1 V)
     (hdrop : G.Drop η V) {b : Vec n} (hb : b ∈ G.Aset η) {i : Fin n} (hbi : b i = 0)
     (hnA : ∀ k, G.mu k ≤ 0 → b k = 0 → fderiv ℝ V b (ev k) ≤ 0) :
@@ -175,7 +175,7 @@ theorem drop_ok (hSh : G.Shift η) {x : Vec n} (hx : x ∈ G.Aset η) {k : Fin n
     · exact h2
     · exact h1.trans (d0_le G hj)
 
-/-- Step 4, type (A): lower coordinate `k` (where `∂_k V > 0` near `b`). -/
+/-- Appendix A, Claim A (type 1): lower coordinate `k`, where `∂_k V > 0` near `b`. -/
 theorem typeA_path (hSh : G.Shift η) (V : Vec n → ℝ) (hV : ContDiff ℝ 1 V)
     {b : Vec n} {k : Fin n} (hk : G.mu k ≤ 0) (hbk : b k = 0)
     {D ρ : ℝ} (hD : 0 < D) (hDdef : fderiv ℝ V b (ev k) = D)
@@ -221,7 +221,7 @@ theorem typeA_path (hSh : G.Shift η) (V : Vec n → ℝ) (hV : ContDiff ℝ 1 V
       nlinarith [ht.1]
     nlinarith
 
-/-- Step 4, type (B): move along `v(b,i)`, then lower coordinate `i`. -/
+/-- Appendix A, Claim B (type 2): move along `v(b,i)`, then lower coordinate `i`. -/
 theorem typeB_path (hO : G.OneShotFacts) (hSh : G.Shift η) (hZ : ∃ i, G.mu i ≤ 0) (V : Vec n → ℝ)
     (hV : ContDiff ℝ 1 V) {b : Vec n} (hb : b ∈ G.Aset η) {i : Fin n} (hi : G.mu i ≤ 0)
     (hbi : b i = 0) {ρ θ τ c : ℝ}
@@ -331,7 +331,7 @@ theorem typeB_path (hO : G.OneShotFacts) (hSh : G.Shift η) (hZ : ∃ i, G.mu i 
   · have := hV2' _ (hm2 t ⟨by linarith [ht.1], ht.2⟩ ht.1)
     rw [hγ2 t ht.1]; linarith
 
-/-- The property proved on neighbourhoods of points of `D₀` (Steps 2–4). -/
+/-- The property proved on neighbourhoods of points of `D₀`. -/
 def LocP (η : ℝ) (V : Vec n → ℝ) (U : Set (Vec n)) : Prop :=
   ∃ δ > 0, ∃ c > 0, ∀ w ∈ G.Aset η, ∀ i, G.mu i ≤ 0 → w i = G.d0 w → 0 < G.d0 w → G.d0 w ≤ δ →
     w + G.d0 w • -ev i ∈ U → PathOK G η V w c
@@ -347,7 +347,7 @@ theorem small_lt (x y : ℝ) : ∀ᶠ ρ in 𝓝 (0 : ℝ), x < y → x + 4 * ρ
     linarith
   · exact Eventually.of_forall fun ρ h' => absurd h' h
 
-/-- Steps 1–2 and 4 at one point `b ∈ D₀`. -/
+/-- `LocP` holds on a neighbourhood of every point `b ∈ D₀`. -/
 theorem local_collar (hO : G.OneShotFacts) (hSh : G.Shift η) (hS : G.SoloGrad η) (hZ : ∃ i, G.mu i ≤ 0)
     (V : Vec n → ℝ) (hV : ContDiff ℝ 1 V) (hdrop : G.Drop η V) {b : Vec n} (hb : b ∈ G.D0 η) :
     ∃ U ∈ 𝓝 b, LocP G η V U := by

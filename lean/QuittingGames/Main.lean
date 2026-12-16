@@ -95,7 +95,7 @@ theorem main (G : Game n) (hn : 2 ≤ n) (ε : ℝ) (hε : 0 < ε) :
   · push Not at hZ
     by_cases hc : ∃ i, G.normalize.c i ≤ 0
     · obtain ⟨i₀, hi₀⟩ := hc
-      obtain ⟨x, hx⟩ := G.normalize.caseII hO hn hZ i₀ hi₀
+      obtain ⟨x, hx⟩ := G.normalize.caseII hO hZ i₀ hi₀
       exact ⟨x, hx.mono hε.le⟩
     · push Not at hc
       exact ⟨_, (G.normalize.caseIII hO (fun i => (hc i).le)).mono hε.le⟩

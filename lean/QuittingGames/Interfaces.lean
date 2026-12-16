@@ -4,7 +4,7 @@ import QuittingGames.Basic
 # Interfaces between the modules
 Each structure is a contract proved in one file (`Game.oneShotFacts`, `indexFacts`, `soloGrad`,
 `noLocalMin`, `collarFact`) and used as a hypothesis elsewhere; `Main.lean` discharges them all.
-Section and lemma numbers refer to `paper/quitting_existence.tex`.
+Section, lemma and equation numbers refer to the paper.
 -/
 
 open Finset
@@ -20,7 +20,7 @@ namespace Game
 variable (G : Game n)
 
 /-- `V` decreases by at least the hazard along every one-shot equilibrium in `K`
-(equation (drop), Section 3.3). -/
+(inequality (11), Section 3.3). -/
 def Drop (η : ℝ) (V : Vec n → ℝ) : Prop :=
   ∀ w ∈ G.K η, ∀ p ∈ G.E w, hazard p ≤ V w - V (G.Y w p)
 
@@ -31,7 +31,7 @@ structure OneShotFacts : Prop where
   B_ge_one : 1 ≤ G.B
   r_bound : ∀ S i, |G.r S i| ≤ G.B - 1
   c_bound : ∀ i, |G.c i| ≤ G.B - 1
-  /-- `Y_i = p_i b_i + (1 - p_i)(A_i + (1 - Q_i) w_i)` (equation (affine)). -/
+  /-- `Y_i = p_i b_i + (1 - p_i)(A_i + (1 - Q_i) w_i)` (equation (2)). -/
   Y_decomp : ∀ w p i, G.Y w p i = p i * G.quitPay p i + (1 - p i) * G.contPay w p i
   quitPay_update : ∀ p i t, G.quitPay (Function.update p i t) i = G.quitPay p i
   contTerm_update : ∀ p i t, G.contTerm (Function.update p i t) i = G.contTerm p i
@@ -39,7 +39,7 @@ structure OneShotFacts : Prop where
   contProb_split : ∀ (p : Vec n) i, contProb p = (1 - p i) * (1 - rivalQ p i)
   probSet_sum : ∀ p : Vec n,
     ∑ S ∈ univ.filter (fun S : Finset (Fin n) => S.Nonempty), probSet p S = hazard p
-  /-- Equation (eqpayoff). -/
+  /-- Equation (3). -/
   Y_eq_max : ∀ w, ∀ p ∈ G.E w, ∀ i, G.Y w p i = max (G.quitPay p i) (G.contPay w p i)
   E_mixed : ∀ w, ∀ p ∈ G.E w, IsMixed p
   quitPay_bound : ∀ p, IsMixed p → ∀ i, |G.quitPay p i| ≤ G.B - 1

@@ -73,8 +73,8 @@ picks `η = min {ε/16, 1, half of the smallest positive μ_i}`. Lemma 4.4 repla
 the proof is a first-order condition on the box, compared with the solo inequality (`Game.noLocalMin`). The file
 `LocalIndex.lean` keeps its old name.
 
-Size (`wc -l`): 4,092 lines. The game-theoretic part has 3,488 lines (Basic 234, Interfaces 115, OneShot 664,
-Payoff 612, Potential 204, Degree 327, LocalIndex 167, Collar 470, Topology 592, Main 103); the degree construction
+Size (`wc -l`): 4,088 lines. The game-theoretic part has 3,484 lines (Basic 234, Interfaces 115, OneShot 661,
+Payoff 611, Potential 204, Degree 327, LocalIndex 167, Collar 470, Topology 592, Main 103); the degree construction
 has 602 (Core 308, Approx 61, Deg 233). `QuittingGames.lean` has 2.
 
 ## Build

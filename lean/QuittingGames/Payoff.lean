@@ -201,10 +201,9 @@ theorem Game.caseIII (G : Game n) (hO : G.OneShotFacts) (hc : ∀ i, 0 ≤ G.c i
   nlinarith [iInf_survive_le_one hx', iInf_survive_nonneg hx', hc i]
 
 /-- Theorem 5.5(ii). -/
-theorem Game.caseII (G : Game n) (hO : G.OneShotFacts) (_hn : 2 ≤ n) (hpos : ∀ i, 0 < G.mu i)
+theorem Game.caseII (G : Game n) (hO : G.OneShotFacts) (hpos : ∀ i, 0 < G.mu i)
     (i₀ : Fin n) (hc : G.c i₀ ≤ 0) : ∃ x : Profile n, G.IsEpsEq x 0 := by
   classical
-  clear _hn
   have hR : ∀ k, k ≠ i₀ → 0 < G.R k i₀ := fun k hk => by
     by_contra h3
     have := hO.mu_le_max k i₀ hk

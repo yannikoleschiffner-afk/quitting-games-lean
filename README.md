@@ -16,9 +16,8 @@
 -->
 <!-- header:end -->
 
-Supplementary material for the paper of this title by Yannik Ole Schiffner (preprint, under review at a journal). Archived release: https://doi.org/10.5281/zenodo.25012846. The files in
-`lean/`, `StatementAudit.lean` and `sv_example_check.py` match that release line for line.
-Code license: Apache-2.0.
+Supplementary material for the paper of this title by Yannik Ole Schiffner (preprint, under review at a journal). Archived release: https://doi.org/10.5281/zenodo.25012846. The code here
+has been tidied since; see [Changes since version 1](#changes-since-version-1). Code license: Apache-2.0.
 
 The paper proves that every quitting game with finitely many players has, for every ε > 0, a Nash ε-equilibrium.
 Solan and Vieille (2002, p. 365) wrote that it was not known whether this holds. For two or more players the theorem
@@ -43,12 +42,11 @@ Each box is a file of `lean/QuittingGames/` with its length and, for the proof m
 proves; an arrow from A to B means that B imports A. `Basic.lean` holds every definition the statement of `QG.main`
 uses, `Interfaces.lean` states as structures the facts that the other modules prove, and `Main.lean` combines them
 into Theorem 5.5 and the Main Theorem. The topological degree is built separately in `Brouwer/` (3 files, 602
-lines), which imports only Mathlib. In all, the formalization has 4,092 lines in 14 files: 3,488 in the 10
+lines), which imports only Mathlib. In all, the formalization has 4,088 lines in 14 files: 3,484 in the 10
 game-theoretic files, 602 in `Brouwer/` and 2 in the root file `QuittingGames.lean`.
 
-Section, lemma and theorem numbers in the Lean files refer to the paper. `Basic.lean` and `Interfaces.lean` name its
-LaTeX source, `paper/quitting_existence.tex`, which is not part of this repository. The figure is drawn from the
-import lines and line counts by `python docs/make_architecture.py`.
+Section, lemma, theorem and equation numbers in the Lean files refer to the paper. The figure is drawn from the import
+lines and line counts by `python docs/make_architecture.py`.
 
 ## Contents
 
@@ -58,6 +56,14 @@ import lines and line counts by `python docs/make_architecture.py`.
 | `StatementAudit.lean` | Prints the statement of `QG.main`, every definition it uses and its axioms; evaluates the payoff on simple profiles; proves that "never quit" is not a 1/2-equilibrium of a two-player game. |
 | `sv_example_check.py` | Check of the paper's remark on the example of Solan and Vieille, including the quartic for their period-2 equilibrium, in exact arithmetic (sympy) and with rigorous interval bounds (python-flint). |
 | `docs/` | The figure above (`figures/`, light and dark variants) and `make_architecture.py`, which draws it. |
+
+## Changes since version 1
+
+Version 1 of the Zenodo record is commit
+[94974de](https://github.com/yannikoleschiffner-afk/quitting-games-lean/tree/94974de). The statement of `QG.main`, the
+definitions it uses, `StatementAudit.lean` and `sv_example_check.py` have not changed since then. In the library one
+unused lemma and one unused hypothesis were removed, the lemma `eq_of_locallyConst` moved into the namespace `QG`, and
+some comments now use the terms and numbers of the paper instead of those of an earlier draft.
 
 ## Lean
 
@@ -98,7 +104,7 @@ the paper and, for the code, the archived release (https://doi.org/10.5281/zenod
 
 [uniform-equilibrium-lean](https://github.com/yannikoleschiffner-afk/uniform-equilibrium-lean): the Lean
 formalization for *Uniform equilibrium in finite stochastic games* (https://doi.org/10.5281/zenodo.25130585). It
-includes the library `QuittingGames` unchanged and uses its degree theory.
+contains a copy of the degree construction in `Brouwer/`.
 
 ## References
 
