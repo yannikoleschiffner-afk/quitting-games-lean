@@ -16,8 +16,9 @@
 -->
 <!-- header:end -->
 
-Supplementary material for the paper of this title by Yannik Ole Schiffner (preprint, under review at a journal). Archived release: https://doi.org/10.5281/zenodo.25012846. The code here
-has been tidied since; see [Changes since version 1](#changes-since-version-1). Code license: Apache-2.0.
+Supplementary material for the paper of this title by Yannik Ole Schiffner (preprint, under review at a journal). Archived on Zenodo: the code here is [version 1.1](https://doi.org/10.5281/zenodo.25285092),
+and the paper refers to [version 1](https://doi.org/10.5281/zenodo.25012846); see [Changes since version 1](#changes-since-version-1).
+Code license: Apache-2.0.
 
 The paper proves that every quitting game with finitely many players has, for every ε > 0, a Nash ε-equilibrium.
 Solan and Vieille (2002, p. 365) wrote that it was not known whether this holds. For two or more players the theorem
@@ -59,8 +60,8 @@ lines and line counts by `python docs/make_architecture.py`.
 
 ## Changes since version 1
 
-Version 1 of the Zenodo record is commit
-[94974de](https://github.com/yannikoleschiffner-afk/quitting-games-lean/tree/94974de). The statement of `QG.main`, the
+On Zenodo, version 1 is commit [94974de](https://github.com/yannikoleschiffner-afk/quitting-games-lean/tree/94974de) and
+version 1.1 has the code of commit [10ab6e1](https://github.com/yannikoleschiffner-afk/quitting-games-lean/tree/10ab6e1). The statement of `QG.main`, the
 definitions it uses, `StatementAudit.lean` and `sv_example_check.py` have not changed since then. In the library one
 unused lemma and one unused hypothesis were removed, the lemma `eq_of_locallyConst` moved into the namespace `QG`, and
 some comments now use the terms and numbers of the paper instead of those of an earlier draft.
@@ -98,7 +99,8 @@ paper); and the remarks on the example and on uniformity. The example is checked
 ## Cite
 
 [`CITATION.cff`](CITATION.cff) holds the citation data, and GitHub shows it under "Cite this repository". Please cite
-the paper and, for the code, the archived release (https://doi.org/10.5281/zenodo.25012846).
+the paper and, for the code, the archived version you used: 1.1 (https://doi.org/10.5281/zenodo.25285092) or
+1 (https://doi.org/10.5281/zenodo.25012846).
 
 ## Related
 

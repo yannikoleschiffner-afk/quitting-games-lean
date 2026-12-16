@@ -6,13 +6,16 @@ authors:
   - family-names: "Schiffner"
     given-names: "Yannik Ole"
     affiliation: "National University of Singapore"
-version: "1"
-date-released: 2026-12-09
-doi: "10.5281/zenodo.25012846"
+version: "1.1"
+date-released: 2026-12-16
+doi: "10.5281/zenodo.25285092"
 identifiers:
   - type: doi
+    value: "10.5281/zenodo.25285092"
+    description: "Version 1.1, archived on Zenodo"
+  - type: doi
     value: "10.5281/zenodo.25012846"
-    description: "Version 1, archived on Zenodo"
+    description: "Version 1, archived on Zenodo; the paper refers to it"
   - type: doi
     value: "10.5281/zenodo.25012845"
     description: "All versions on Zenodo (concept DOI)"
